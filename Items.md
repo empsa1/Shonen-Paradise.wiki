@@ -1,0 +1,14 @@
+-7 swords of the mist
+-Kunai
+-Hirashin Kunai
+-Shuriken
+-Fuma Shuriken
+-Senbon
+-Chokuto
+-Tengo
+-Adamantine Staff
+-Kusanagi
+-Asuma Blades
+-Scythe
+-Anbu Cloathes
+-Kage Cloathes
