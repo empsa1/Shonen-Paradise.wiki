@@ -1,0 +1,27 @@
+1st Release (Trying to get most of the presumed used jutsus during the warring states + a bit more)
+
+-Flying Thunder God: https://www.youtube.com/watch?v=WIFY1mI1ePk
+-Body Replacement Technique:
+-Chakra Supression Technique:
+-Body Flicker Technique: https://youtu.be/FT4FxREO6n0
+-Assassination Technique: https://naruto.fandom.com/wiki/Assassination_Technique
+-Ball of Light Technique: https://naruto.fandom.com/wiki/Ball_of_Light_Technique
+-Binding Snake Glare Spell: https://naruto.fandom.com/wiki/Binding_Snake_Glare_Spell
+-Blade of Wind: https://naruto.fandom.com/wiki/Blade_of_Wind
+-Cactus Genjutsu: https://naruto.fandom.com/wiki/Cactus_Genjutsu
+-Shadow Clone Jutsu (all iterations)
+-Kai Technique
+-Shadow Manipulation (all iterations)
+-Sharingan (all iterations)
+-Genjutsu (all iterations)
+-Amaterasu (all iterations)
+-Byakugan (all iterations)
+-Gentle Fist (All iterations)
+-Wood release (all iterations)
+-Water release (all iterations)
+-Earth Release (all iterations)
+-Lightning Release (all itearations)
+-Fire Release (all iterations)
+-Wind Release (all iterations)
+-Tsukuyomi (all scenarios)
+-Kamui (all iterations)
