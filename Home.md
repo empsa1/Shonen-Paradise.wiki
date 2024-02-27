@@ -1,1 +1,1 @@
-Welcome to the Shonen-Paradise wiki!
+# Welcome to the Shonen-Paradise wiki!
