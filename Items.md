@@ -1,4 +1,4 @@
-#Bone Sword#
+`# `#Bone Sword#
 #Kunai#
 #Smoke Bomb#
 #Short Sword (Tanto)#
